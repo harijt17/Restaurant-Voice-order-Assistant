@@ -1,3 +1,86 @@
 {
-  "items": ["burger", "pizza", "fries", "coke", "sandwich"]
+  "restaurant": "RVA Cafe",
+  "currency": "INR",
+  "items": [
+    {
+      "id": "burger_classic",
+      "name": "classic burger",
+      "category": "Burgers",
+      "price": 149,
+      "aliases": ["burger", "regular burger", "classic burgers"],
+      "veg": false
+    },
+    {
+      "id": "veg_burger",
+      "name": "veg burger",
+      "category": "Burgers",
+      "price": 129,
+      "aliases": ["vegetable burger", "veggie burger", "veg burgers"],
+      "veg": true
+    },
+    {
+      "id": "cheese_pizza",
+      "name": "cheese pizza",
+      "category": "Pizza",
+      "price": 249,
+      "aliases": ["pizza", "cheesy pizza", "cheese pizzas"],
+      "veg": true
+    },
+    {
+      "id": "paneer_tikka_pizza",
+      "name": "paneer tikka pizza",
+      "category": "Pizza",
+      "price": 299,
+      "aliases": ["paneer pizza", "tikka pizza", "paneer tikka pizzas"],
+      "veg": true
+    },
+    {
+      "id": "masala_fries",
+      "name": "masala fries",
+      "category": "Sides",
+      "price": 99,
+      "aliases": ["fries", "french fries", "masala fry"],
+      "veg": true
+    },
+    {
+      "id": "veg_sandwich",
+      "name": "veg sandwich",
+      "category": "Sandwiches",
+      "price": 119,
+      "aliases": ["sandwich", "vegetable sandwich", "veg sandwiches"],
+      "veg": true
+    },
+    {
+      "id": "chicken_wrap",
+      "name": "chicken wrap",
+      "category": "Wraps",
+      "price": 179,
+      "aliases": ["wrap", "chicken roll", "chicken wraps"],
+      "veg": false
+    },
+    {
+      "id": "cold_coffee",
+      "name": "cold coffee",
+      "category": "Beverages",
+      "price": 89,
+      "aliases": ["coffee", "iced coffee", "cold coffees"],
+      "veg": true
+    },
+    {
+      "id": "coke",
+      "name": "coke",
+      "category": "Beverages",
+      "price": 59,
+      "aliases": ["cola", "soft drink", "coca cola"],
+      "veg": true
+    },
+    {
+      "id": "brownie",
+      "name": "brownie",
+      "category": "Desserts",
+      "price": 109,
+      "aliases": ["chocolate brownie", "brownies"],
+      "veg": true
+    }
+  ]
 }
