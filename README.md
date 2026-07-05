@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Restaurant Voice Order Assistant
 
 Voice-first restaurant ordering demo built with FastAPI and Streamlit. The app accepts a typed transcript, microphone recording, or uploaded audio file, detects restaurant order intent, extracts menu items into a structured cart, and stores transcripts for replay.
@@ -76,3 +77,6 @@ pytest
 ## Notes
 
 Speech-to-text is intentionally lightweight. If audio transcription is unavailable because the service or package is missing, the typed transcript fallback still supports the complete order extraction workflow.
+=======
+# Restaurant-Voice-order-Assistant
+>>>>>>> 6cb8c0ae78a4307a7a3d99cca50dac6f6b757d21
